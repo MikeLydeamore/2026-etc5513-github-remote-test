@@ -1,0 +1,16 @@
+---
+title: "Untitled"
+format: html
+---
+
+
+```{r}
+library(tidyverse)
+library(palmerpenguins)
+
+penguins |>
+    ggplot(aes(x=bill_depth_mm, fill=species)) + 
+    geom_histogram()
+```
+
+I love histograms
